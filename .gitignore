@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+simulation.log
+
+# Simulation Outputs
+output/
+*.png
+# Except if you want to keep example images, you can comment the above out
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.idea/
+.vscode/
+
+# Ignore ML model checkpoints or pickles if any
+*.pkl
